@@ -14,6 +14,14 @@ export const AboutContainer = styled.section`
   margin-right: 1rem;
   border: 2px solid ${props => props.theme.border};
 
+  .AboutImg {
+    max-width: 400px;
+  }
+
+  .AboutImg img {
+    height: 100% !important;
+  }
+
   // .AboutImg {
   //   width: 350px;
   //   height: 350px;

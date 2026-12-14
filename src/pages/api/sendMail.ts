@@ -21,7 +21,7 @@ export default async function handler(req: NextApiRequest, res: NextApiResponse)
   try {
     await transporter.sendMail({
       from: `"Portfolio Contact" <${process.env.MAIL_USER}>`,
-      to: 'your-email@example.com', // ✅ replace with YOUR email
+      to: 'manojkumarappadurai@gmail.com', // ✅ replace with YOUR email
       subject: `New message from ${name}`,
       html: `
         <h2>Contact Form Message</h2>

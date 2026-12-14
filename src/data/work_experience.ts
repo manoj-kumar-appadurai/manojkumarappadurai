@@ -1,6 +1,30 @@
 const work_experience = [
     {
         id: 1,
+        img: '/experience/selfemployed.png',
+        title: {
+            en: 'Self-Employed',
+            ta: 'சுயதொழில் செய்பவர்',
+        },
+        office: {
+            en: 'Freelance Graphic Designer',
+            ta: 'சுயாதீன கிராஃபிக் வடிவமைப்பாளர்',
+        },
+        description: {
+            en: '✯ Created packaging designs and social media creatives for small business clients across various industries. Developed visual assets using Adobe Photoshop and AI-assisted workflows, adapting layouts to brand identities and different digital and print formats. Managed projects from initial concepts through final design delivery.',
+            ta: '✯ பல்வேறு சிறு தொழில் நிறுவனங்களுக்காக பேக்கேஜிங் வடிவமைப்புகள் மற்றும் சமூக ஊடகப் பதிவுகளை உருவாக்கினேன். Adobe Photoshop மற்றும் AI கருவிகளைப் பயன்படுத்தி, நிறுவனங்களின் பிராண்ட் அடையாளத்திற்கு ஏற்ப டிஜிட்டல் மற்றும் அச்சு வடிவமைப்புகளை உருவாக்கி, ஆரம்பக் கருத்து முதல் இறுதி வடிவமைப்பு வரை பணிகளை மேற்கொண்டேன்.',
+        },
+        tags: [
+            { name: 'Figma', icon: '/icons/Figma.png' },
+            { name: 'Canva', icon: '/icons/canva.png' },
+            { name: 'Powerpoint', icon: '/icons/photoshop.png' },
+            { name: 'ChatGPT', icon: '/icons/openai.png' }
+        ],
+        date: 'Jul 2025 to Present',
+        link: 'https://www.behance.net/_manoj_kumar',
+    },
+    {
+        id: 2,
         img: '/experience/touchmark.png',
         title: {
             en: 'Touchmark Descience Pvt Ltd',
@@ -29,7 +53,7 @@ const work_experience = [
         link: 'https://www.touchmarkdes.com/',
     },
     {
-        id: 2,
+        id: 3,
         img: '/experience/activevertex.png',
         title: {
             en: 'Active Vertex Private Limited',
